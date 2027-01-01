@@ -63,3 +63,7 @@ Run `python drive_audit.py --help` for the rest.
 With the default settings, folder and file names only go to the AI server on your own PC. The reports contain those names too, so look through them before sharing.
 
 Windows system folders, `Program Files` and the Recycle Bin are skipped.
+
+## License
+
+[MIT](LICENSE)
