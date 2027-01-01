@@ -1,0 +1,4 @@
+# Audit reports list private folder names
+cleanup_report*.md
+unsure_folders*.md
+__pycache__/
